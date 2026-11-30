@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**85** solved · 77 problems · 3 labs · 5 math
+**86** solved · 77 problems · 3 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -107,6 +107,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-10-28 | [solution](math/0132-adam-bias-correction) |
 | [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-10-29 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-10-29 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Word order matters](https://www.deep-ml.com/intuition/word-order-matters) | easy | 2026-11-30 | [solution](intuition/word-order-matters-word-order-matters) |
 
 ---
 
