@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:37:00.967Z",
+  "generated_at": "2026-12-07T13:10:47.329Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -1160,6 +1160,19 @@
       "last_pushed_at": "2026-12-07T12:36:59.598Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1272": {
+      "kind": "problem",
+      "id": "1272",
+      "title": "Tensor Puzzle: Identity Matrix from Comparisons",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1272",
+      "path": "problems/1272-tensor-puzzle-identity-matrix-from-comparisons",
+      "first_solved_at": "2026-12-07T13:10:45.929Z",
+      "last_pushed_at": "2026-12-07T13:10:45.929Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
